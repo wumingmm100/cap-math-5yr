@@ -2,7 +2,7 @@
 
 專為準備 **108 課綱國中教育會考數學科** 的國三學生打造的免費開源複習資源包，完整收錄 **111、112、113、114、115 年共 5 屆、135 題**（125 題選擇＋10 題非選擇題），結合心測中心歷屆**全國逐題通過率**分級（基礎／進階／壓軸），每題皆附**題目原圖＋不破題卡關提示（Hint）＋含幾何輔助線與完整分數根號之詳解原圖＋網路影音連結建議**。
 
-> **🔗 國三會考三科衝刺系列：** 🔬 [自然科（250 題）](https://wumingmm100.github.io/cap-science-5yr/) ｜ 📐 **[數學科（135 題含非選）](https://wumingmm100.github.io/cap-math-5yr/)** ｜ 🌍 [社會科（270 題）](https://wumingmm100.github.io/cap-society-5yr/)
+> **🔗 國三會考四科衝刺系列：** [🔬 自然](https://wumingmm100.github.io/cap-science-5yr/) ｜ [📐 數學](https://wumingmm100.github.io/cap-math-5yr/) ｜ [🌍 社會](https://wumingmm100.github.io/cap-society-5yr/) ｜ [🔤 英文](https://wumingmm100.github.io/cap-english-5yr/)
 
 ---
 
